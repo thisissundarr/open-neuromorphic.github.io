@@ -6,7 +6,7 @@ date: 2026-02-20T16:55:11-05:00 # Date of the workshop (YYYY-MM-DD).
 start_time: "07:00" # Event start time (24-hour format HH:MM).
 end_time: "08:00"   # Event end time (24-hour format HH:MM).
 time_zone: "EST"    # Timezone (e.g., CET, CEST, EST, PST).
-description: "Join us for an insightful workshop on Vector Symbolic Algebras by P. Michael Furlong. Discover [Key Takeaway 1] and explore [Key Takeaway 2] in neuromorphic computing."
+description: "Join us for an insightful workshop on Vector Symbolic Algebras by P. Michael Furlong. Discover vector algebra and explore [Key Takeaway 2] in neuromorphic computing."
 upcoming: true # Set to 'true' for future events. Change to 'false' after the event.
 video: ""      # After the event, add the YouTube video ID (e.g., "dQw4w9WgXcQ").
 image: "workshop-banner.png" # Main banner image (1200x630px ideal for sharing). Place in this workshop's folder.
